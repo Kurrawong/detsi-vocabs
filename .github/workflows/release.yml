@@ -22,7 +22,7 @@ env:
   AZURE_FUNCTION_APP_NAME: ${{ vars.AZURE_FUNCTION_APP_NAME }}
   AZURE_FUNCTION_APP_PROJECT_PATH: prez
   AZURE_STATIC_WEB_APP_NAME: ${{ vars.AZURE_STATIC_WEB_APP_NAME }}
-  PREZ_UI_GIT_TAG: 0.1.3
+  PREZ_UI_GIT_TAG: 0.2.0
   PREZ_UI_REPO_URL: https://github.com/Kurrawong/detsi-prez-ui
 
 jobs:
@@ -90,11 +90,11 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20.18.0"
+          node-version: "24"
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
         with:
-          version: "9.0.5"
+          version: "12.29.0"
           run_install: false
 
       - name: Clone Prez UI repository
