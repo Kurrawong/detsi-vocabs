@@ -15,4 +15,4 @@ dev = [
 ]
 
 [tool.uv.sources]
-prez = { git = "https://github.com/RDFLib/prez.git", rev = "v4.25.3" }
+prez = { git = "https://github.com/RDFLib/prez.git", rev = "v4.26.0" }
